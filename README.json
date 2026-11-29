@@ -296,10 +296,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-28T02:05:59Z",
-                    "open_issues": 67,
+                    "open_issues": 68,
                     "owner": "Tencent",
                     "repo": "AngelSlim",
-                    "stars": 1845,
+                    "stars": 1849,
                     "topics": [
                       "audio",
                       "deepseek",
@@ -1143,10 +1143,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T08:56:07Z",
-                    "open_issues": 91,
+                    "open_issues": 92,
                     "owner": "intel",
                     "repo": "auto-round",
-                    "stars": 1708,
+                    "stars": 1709,
                     "topics": [
                       "diffusers",
                       "gguf",
@@ -1600,8 +1600,8 @@
                     "id": 494232964,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-27T19:14:07Z",
-                    "open_issues": 1436,
+                    "last_commit": "2026-11-29T01:06:58Z",
+                    "open_issues": 1435,
                     "owner": "Dao-AILab",
                     "repo": "flash-attention",
                     "stars": 25357,
@@ -1625,7 +1625,7 @@
                     "open_issues": 223,
                     "owner": "thu-ml",
                     "repo": "SageAttention",
-                    "stars": 4026,
+                    "stars": 4027,
                     "topics": [
                       "attention",
                       "cuda",
@@ -1680,7 +1680,7 @@
                     "open_issues": 37,
                     "owner": "IST-DASLab",
                     "repo": "marlin",
-                    "stars": 1183,
+                    "stars": 1184,
                     "topics": [
                       "4bit",
                       "kernel",
@@ -1706,7 +1706,7 @@
                     "open_issues": 46,
                     "owner": "microsoft",
                     "repo": "T-MAC",
-                    "stars": 1008,
+                    "stars": 1010,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -2812,11 +2812,11 @@
                     "id": 235860204,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T01:55:10Z",
-                    "open_issues": 1588,
+                    "last_commit": "2026-11-29T00:12:40Z",
+                    "open_issues": 1585,
                     "owner": "deepspeedai",
                     "repo": "DeepSpeed",
-                    "stars": 43369,
+                    "stars": 43374,
                     "topics": [
                       "billion-parameters",
                       "compression",
@@ -2847,11 +2847,11 @@
                     "id": 235860204,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T01:55:10Z",
-                    "open_issues": 1588,
+                    "last_commit": "2026-11-29T00:12:40Z",
+                    "open_issues": 1585,
                     "owner": "deepspeedai",
                     "repo": "DeepSpeed",
-                    "stars": 43369,
+                    "stars": 43374,
                     "topics": [
                       "billion-parameters",
                       "compression",
@@ -2882,11 +2882,11 @@
                     "id": 235860204,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T01:55:10Z",
-                    "open_issues": 1588,
+                    "last_commit": "2026-11-29T00:12:40Z",
+                    "open_issues": 1585,
                     "owner": "deepspeedai",
                     "repo": "DeepSpeed",
-                    "stars": 43369,
+                    "stars": 43374,
                     "topics": [
                       "billion-parameters",
                       "compression",
@@ -2921,7 +2921,7 @@
                     "open_issues": 210,
                     "owner": "artidoro",
                     "repo": "qlora",
-                    "stars": 11075,
+                    "stars": 11076,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -2942,7 +2942,7 @@
                     "open_issues": 197,
                     "owner": "mit-han-lab",
                     "repo": "llm-awq",
-                    "stars": 3668,
+                    "stars": 3667,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -3076,10 +3076,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T08:56:07Z",
-                    "open_issues": 91,
+                    "open_issues": 92,
                     "owner": "intel",
                     "repo": "auto-round",
-                    "stars": 1708,
+                    "stars": 1709,
                     "topics": [
                       "diffusers",
                       "gguf",
@@ -3643,11 +3643,11 @@
                     "id": 235860204,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T01:55:10Z",
-                    "open_issues": 1588,
+                    "last_commit": "2026-11-29T00:12:40Z",
+                    "open_issues": 1585,
                     "owner": "deepspeedai",
                     "repo": "DeepSpeed",
-                    "stars": 43369,
+                    "stars": 43374,
                     "topics": [
                       "billion-parameters",
                       "compression",
@@ -3682,7 +3682,7 @@
                     "open_issues": 128,
                     "owner": "bitsandbytes-foundation",
                     "repo": "bitsandbytes",
-                    "stars": 8557,
+                    "stars": 8558,
                     "topics": [
                       "llm",
                       "machine-learning",
@@ -3709,7 +3709,7 @@
                     "open_issues": 27,
                     "owner": "IST-DASLab",
                     "repo": "gptq",
-                    "stars": 2401,
+                    "stars": 2402,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -3786,7 +3786,7 @@
                     "open_issues": 39,
                     "owner": "Tencent",
                     "repo": "hpc-ops",
-                    "stars": 1191,
+                    "stars": 1192,
                     "topics": []
                   },
                   "first_seen": "2026-10-28T00:08:52.754Z"
@@ -3870,8 +3870,8 @@
                     "id": 1145032762,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T10:52:25Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-11-28T06:06:34Z",
+                    "open_issues": 2,
                     "owner": "CURRENTF",
                     "repo": "SparseEngine",
                     "stars": 113,
@@ -4318,6 +4318,31 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "GroupMask: Layer-Adaptive Group-wise Sparsity for Semi-Structured LLM Pruning Arxiv 2026 [Paper]",
+                  "description": "ZhengaoLi/GroupMask",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "An official implementation of Paper \"GroupMask: Layer-Adaptive Group-wise Sparsity for Semi-Structured LLM Pruning\"",
+                    "homepage": null,
+                    "id": 1346863811,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-15T16:49:51Z",
+                    "open_issues": 0,
+                    "owner": "ZhengaoLi",
+                    "repo": "GroupMask",
+                    "stars": 2,
+                    "topics": [
+                      "efficiency",
+                      "llm",
+                      "pruning"
+                    ]
+                  },
+                  "first_seen": "2026-10-28T00:08:52.754Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Compressing LLMs with MoP: Mixture of Pruners Arxiv 2026 [Paper]",
                   "description": "c2d-usp/Efficient-LLMs-with-MoP",
                   "children": [],
@@ -4389,31 +4414,6 @@
                       "kv-cache",
                       "llm-inference",
                       "sparse-attention"
-                    ]
-                  },
-                  "first_seen": "2026-10-28T00:08:52.754Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "GroupMask: Layer-Adaptive Group-wise Sparsity for Semi-Structured LLM Pruning Arxiv 2026 [Paper]",
-                  "description": "ZhengaoLi/GroupMask",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "An official implementation of Paper \"GroupMask: Layer-Adaptive Group-wise Sparsity for Semi-Structured LLM Pruning\"",
-                    "homepage": null,
-                    "id": 1346863811,
-                    "language": "Python",
-                    "license": "MIT",
-                    "last_commit": "2026-11-15T16:49:51Z",
-                    "open_issues": 0,
-                    "owner": "ZhengaoLi",
-                    "repo": "GroupMask",
-                    "stars": 1,
-                    "topics": [
-                      "efficiency",
-                      "llm",
-                      "pruning"
                     ]
                   },
                   "first_seen": "2026-10-28T00:08:52.754Z"
@@ -5671,7 +5671,7 @@
                     "open_issues": 64,
                     "owner": "horseee",
                     "repo": "LLM-Pruner",
-                    "stars": 1146,
+                    "stars": 1145,
                     "topics": [
                       "baichuan",
                       "bloom",
@@ -6982,7 +6982,7 @@
                     "open_issues": 120,
                     "owner": "microsoft",
                     "repo": "LMOps",
-                    "stars": 4482,
+                    "stars": 4481,
                     "topics": [
                       "agi",
                       "gpt",
@@ -7181,7 +7181,7 @@
                     "open_issues": 772,
                     "owner": "nomic-ai",
                     "repo": "gpt4all",
-                    "stars": 77342,
+                    "stars": 77340,
                     "topics": [
                       "ai-chat",
                       "llm-inference"
@@ -7205,7 +7205,7 @@
                     "open_issues": 120,
                     "owner": "microsoft",
                     "repo": "LMOps",
-                    "stars": 4482,
+                    "stars": 4481,
                     "topics": [
                       "agi",
                       "gpt",
@@ -7710,7 +7710,7 @@
                     "open_issues": 124,
                     "owner": "microsoft",
                     "repo": "LLMLingua",
-                    "stars": 6871,
+                    "stars": 6881,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -7889,7 +7889,7 @@
                     "open_issues": 124,
                     "owner": "microsoft",
                     "repo": "LLMLingua",
-                    "stars": 6871,
+                    "stars": 6881,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -7910,7 +7910,7 @@
                     "open_issues": 124,
                     "owner": "microsoft",
                     "repo": "LLMLingua",
-                    "stars": 6871,
+                    "stars": 6881,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -8483,7 +8483,7 @@
                     "open_issues": 0,
                     "owner": "an-yongqi",
                     "repo": "rest-kv",
-                    "stars": 3,
+                    "stars": 4,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -8700,7 +8700,7 @@
                     "open_issues": 5,
                     "owner": "snu-mllab",
                     "repo": "KVzip",
-                    "stars": 229,
+                    "stars": 230,
                     "topics": [
                       "kv-cache-compression",
                       "large-language-models"
@@ -8809,7 +8809,7 @@
                     "open_issues": 0,
                     "owner": "VILA-Lab",
                     "repo": "Elastic-Cache",
-                    "stars": 43,
+                    "stars": 44,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -9273,7 +9273,7 @@
                     "open_issues": 7,
                     "owner": "jy-yuan",
                     "repo": "KIVI",
-                    "stars": 440,
+                    "stars": 441,
                     "topics": [
                       "inference",
                       "large-language-models",
@@ -9576,11 +9576,11 @@
                     "id": 740303686,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T02:58:07Z",
-                    "open_issues": 7511,
+                    "last_commit": "2026-11-29T01:41:58Z",
+                    "open_issues": 7475,
                     "owner": "sgl-project",
                     "repo": "sglang",
-                    "stars": 39140,
+                    "stars": 39167,
                     "topics": [
                       "attention",
                       "blackwell",
@@ -10134,7 +10134,7 @@
                     "open_issues": 223,
                     "owner": "thu-ml",
                     "repo": "SageAttention",
-                    "stars": 4026,
+                    "stars": 4027,
                     "topics": [
                       "attention",
                       "cuda",
@@ -10579,7 +10579,7 @@
                     "open_issues": 52,
                     "owner": "mit-han-lab",
                     "repo": "streaming-llm",
-                    "stars": 7274,
+                    "stars": 7273,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:01:26.130Z"
@@ -10600,7 +10600,7 @@
                     "open_issues": 53,
                     "owner": "JIA-Lab-research",
                     "repo": "LongLoRA",
-                    "stars": 2686,
+                    "stars": 2685,
                     "topics": [
                       "fine-tuning-llm",
                       "large-language-models",
@@ -10714,8 +10714,8 @@
                     "id": 494232964,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-27T19:14:07Z",
-                    "open_issues": 1436,
+                    "last_commit": "2026-11-29T01:06:58Z",
+                    "open_issues": 1435,
                     "owner": "Dao-AILab",
                     "repo": "flash-attention",
                     "stars": 25357,
@@ -10753,11 +10753,11 @@
                 "id": 658928958,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:07:02Z",
-                "open_issues": 4806,
+                "last_commit": "2026-11-29T00:02:31Z",
+                "open_issues": 4831,
                 "owner": "ollama",
                 "repo": "ollama",
-                "stars": 188332,
+                "stars": 188421,
                 "topics": [
                   "deepseek",
                   "gemma",
@@ -10789,11 +10789,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:08:08Z",
-                "open_issues": 2666,
+                "last_commit": "2026-11-29T00:27:00Z",
+                "open_issues": 2682,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136459,
+                "stars": 136513,
                 "topics": [
                   "ggml"
                 ]
@@ -10812,11 +10812,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:31:38Z",
-                "open_issues": 11240,
+                "last_commit": "2026-11-28T21:06:02Z",
+                "open_issues": 11296,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97716,
+                "stars": 97779,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -10854,11 +10854,11 @@
                 "id": 652712035,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T06:14:55Z",
-                "open_issues": 161,
+                "last_commit": "2026-11-28T06:12:56Z",
+                "open_issues": 162,
                 "owner": "lyogavin",
                 "repo": "airllm",
-                "stars": 43564,
+                "stars": 43615,
                 "topics": [
                   "chinese-llm",
                   "chinese-nlp",
@@ -10889,11 +10889,11 @@
                 "id": 740303686,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:58:07Z",
-                "open_issues": 7511,
+                "last_commit": "2026-11-29T01:41:58Z",
+                "open_issues": 7475,
                 "owner": "sgl-project",
                 "repo": "sglang",
-                "stars": 39140,
+                "stars": 39167,
                 "topics": [
                   "attention",
                   "blackwell",
@@ -10933,7 +10933,7 @@
                 "open_issues": 208,
                 "owner": "mozilla-ai",
                 "repo": "llamafile",
-                "stars": 26737,
+                "stars": 26744,
                 "topics": [
                   "cross-platform",
                   "gguf",
@@ -10964,7 +10964,7 @@
                 "open_issues": 369,
                 "owner": "mlc-ai",
                 "repo": "mlc-llm",
-                "stars": 23413,
+                "stars": 23406,
                 "topics": [
                   "language-model",
                   "llm",
@@ -10990,7 +10990,7 @@
                 "open_issues": 191,
                 "owner": "karpathy",
                 "repo": "llama2.c",
-                "stars": 20333,
+                "stars": 20342,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -11008,10 +11008,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T14:09:40Z",
-                "open_issues": 541,
+                "open_issues": 546,
                 "owner": "kvcache-ai",
                 "repo": "ktransformers",
-                "stars": 19710,
+                "stars": 19713,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -11029,10 +11029,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-11-26T07:26:39Z",
-                "open_issues": 389,
+                "open_issues": 390,
                 "owner": "ggml-org",
                 "repo": "ggml",
-                "stars": 16238,
+                "stars": 16246,
                 "topics": [
                   "machine-learning"
                 ]
@@ -11051,11 +11051,11 @@
                 "id": 679366051,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:59:46Z",
-                "open_issues": 2066,
+                "last_commit": "2026-11-29T00:43:39Z",
+                "open_issues": 2076,
                 "owner": "NVIDIA",
                 "repo": "TensorRT-LLM",
-                "stars": 15146,
+                "stars": 15152,
                 "topics": [
                   "blackwell",
                   "cuda",
@@ -11109,7 +11109,7 @@
                 "open_issues": 58,
                 "owner": "FMInference",
                 "repo": "FlexLLMGen",
-                "stars": 9333,
+                "stars": 9332,
                 "topics": [
                   "deep-learning",
                   "gpt-3",
@@ -11161,10 +11161,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T09:56:37Z",
-                "open_issues": 678,
+                "open_issues": 679,
                 "owner": "InternLM",
                 "repo": "lmdeploy",
-                "stars": 8157,
+                "stars": 8158,
                 "topics": [
                   "codellama",
                   "cuda-kernels",
@@ -11193,11 +11193,11 @@
                 "id": 819733173,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:25:50Z",
-                "open_issues": 1181,
+                "last_commit": "2026-11-28T19:47:39Z",
+                "open_issues": 1182,
                 "owner": "kvcache-ai",
                 "repo": "Mooncake",
-                "stars": 7151,
+                "stars": 7156,
                 "topics": [
                   "disaggregation",
                   "inference",
@@ -11246,11 +11246,11 @@
                 "id": 640177564,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:26:04Z",
-                "open_issues": 366,
+                "last_commit": "2026-11-28T13:54:26Z",
+                "open_issues": 367,
                 "owner": "ztxz16",
                 "repo": "fastllm",
-                "stars": 5135,
+                "stars": 5136,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -11292,7 +11292,7 @@
                 "open_issues": 20,
                 "owner": "SciSharp",
                 "repo": "LLamaSharp",
-                "stars": 3827,
+                "stars": 3830,
                 "topics": [
                   "chatbot",
                   "gpt",
@@ -11325,7 +11325,7 @@
                 "open_issues": 64,
                 "owner": "turboderp",
                 "repo": "exllama",
-                "stars": 2946,
+                "stars": 2945,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -11471,7 +11471,7 @@
                 "open_issues": 128,
                 "owner": "bitsandbytes-foundation",
                 "repo": "bitsandbytes",
-                "stars": 8557,
+                "stars": 8558,
                 "topics": [
                   "llm",
                   "machine-learning",
@@ -11494,11 +11494,11 @@
                 "id": 790916393,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:19:41Z",
-                "open_issues": 603,
+                "last_commit": "2026-11-29T00:39:47Z",
+                "open_issues": 618,
                 "owner": "NVIDIA",
                 "repo": "Model-Optimizer",
-                "stars": 5683,
+                "stars": 5686,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -11516,10 +11516,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T21:24:58Z",
-                "open_issues": 173,
+                "open_issues": 174,
                 "owner": "vllm-project",
                 "repo": "llm-compressor",
-                "stars": 3998,
+                "stars": 4000,
                 "topics": [
                   "compression",
                   "quantization"
@@ -11543,7 +11543,7 @@
                 "open_issues": 197,
                 "owner": "mit-han-lab",
                 "repo": "llm-awq",
-                "stars": 3668,
+                "stars": 3667,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -11585,7 +11585,7 @@
                 "open_issues": 885,
                 "owner": "pytorch",
                 "repo": "ao",
-                "stars": 3039,
+                "stars": 3040,
                 "topics": [
                   "brrr",
                   "cuda",
@@ -11636,11 +11636,11 @@
                 "id": 816158613,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T01:22:34Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-29T01:45:21Z",
+                "open_issues": 53,
                 "owner": "ModelCloud",
                 "repo": "GPTQModel",
-                "stars": 1296,
+                "stars": 1297,
                 "topics": [
                   "cuda",
                   "gptq",
@@ -12072,7 +12072,7 @@
                 "id": 1449586615,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T20:18:03Z",
+                "last_commit": "2026-11-28T17:19:54Z",
                 "open_issues": 0,
                 "owner": "AmSach",
                 "repo": "maple",
@@ -12121,11 +12121,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:16:47Z",
-                "open_issues": 1030,
+                "last_commit": "2026-11-29T01:40:42Z",
+                "open_issues": 1033,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12497,
+                "stars": 12506,
                 "topics": [
                   "amd",
                   "cuda",
@@ -12158,7 +12158,7 @@
                 "open_issues": 14,
                 "owner": "NVIDIA",
                 "repo": "kvpress",
-                "stars": 1261,
+                "stars": 1264,
                 "topics": [
                   "inference",
                   "kv-cache",
@@ -12390,11 +12390,11 @@
                 "id": 725205304,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:55:33Z",
-                "open_issues": 608,
+                "last_commit": "2026-11-29T01:45:25Z",
+                "open_issues": 614,
                 "owner": "unslothai",
                 "repo": "unsloth",
-                "stars": 80395,
+                "stars": 80443,
                 "topics": [
                   "agent",
                   "ai",
@@ -12432,11 +12432,11 @@
                 "id": 646410686,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T04:38:40Z",
-                "open_issues": 1275,
+                "last_commit": "2026-11-28T06:26:36Z",
+                "open_issues": 1277,
                 "owner": "hiyouga",
                 "repo": "LlamaFactory",
-                "stars": 76314,
+                "stars": 76318,
                 "topics": [
                   "agent",
                   "ai",
@@ -12474,11 +12474,11 @@
                 "id": 176982014,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T02:09:13Z",
-                "open_issues": 2208,
+                "last_commit": "2026-11-29T01:02:13Z",
+                "open_issues": 2205,
                 "owner": "NVIDIA",
                 "repo": "Megatron-LM",
-                "stars": 18570,
+                "stars": 18578,
                 "topics": [
                   "large-language-models",
                   "model-para",
@@ -12500,7 +12500,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-10T20:07:37Z",
-                "open_issues": 364,
+                "open_issues": 368,
                 "owner": "Lightning-AI",
                 "repo": "litgpt",
                 "stars": 13770,
@@ -12532,7 +12532,7 @@
                 "open_issues": 106,
                 "owner": "Lightning-AI",
                 "repo": "lit-llama",
-                "stars": 6079,
+                "stars": 6080,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:01:26.130Z"
@@ -12793,11 +12793,11 @@
                 "id": 552661142,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:14:10Z",
-                "open_issues": 786,
+                "last_commit": "2026-11-28T22:37:30Z",
+                "open_issues": 787,
                 "owner": "langchain-ai",
                 "repo": "langchain",
-                "stars": 150087,
+                "stars": 150115,
                 "topics": [
                   "agents",
                   "ai",
@@ -12923,7 +12923,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:59:51.310Z",
+    "last_updated": "2026-11-29T01:45:20.031Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome LLM compression research papers and tools.",
